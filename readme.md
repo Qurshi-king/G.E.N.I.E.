@@ -1,7 +1,7 @@
-# ⚙️ MARK LVIII (58)
-### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
+# ⚙️ G.E.N.I.E
+### The Ultimate Cross-Platform Personal AI Assistant — By Shafat.Shadi
 
-> 📺 **[Watch the full setup video on YouTube](https://www.youtube.com/@FatihMakes)**
+
 
 A real-time voice AI that can hear, see, speak, and control your computer — on any OS. Supports Windows, macOS, and Linux. Built on the Gemini Live API for native audio streaming, delivering zero subscriptions and total digital autonomy.
 
@@ -9,8 +9,8 @@ A real-time voice AI that can hear, see, speak, and control your computer — on
 
 ## ✨ Overview
 
-Mark LVII gave the assistant work that carries on while you are not watching.
-**Mark LVIII makes it pick the right thing, look the part, and take the plugins
+G.E.N.I.E gave the assistant work that carries on while you are not watching.
+**G.E.N.I.E makes it pick the right thing, look the part, and take the plugins
 built for the Academy as they are.**
 
 It **reaches for the right tool**. A bench of 110 real requests in seven languages,
@@ -31,7 +31,6 @@ It **has a new face**. The HUD is one living screen: numbered panels wired to a 
 **Appearance** panel where the colour, background, motion, glow and every panel
 are yours to change, live.
 
-And it **runs the [Academy](https://whop.com/fatihmakes/products/fatihmakes-academy/)'s
 plugins unchanged** — the same file that runs in Torvis loads here, including **Face Lock**, which keeps the computer locked until it has
 seen you, with your own **PIN** as the way back in.
 
@@ -40,15 +39,15 @@ seen you, with your own **PIN** as the way back in.
 
 ---
 
-## 🆕 What's New in Mark LVIII
+## 🆕 What's New in G.E.N.I.E
 
 ### 🎯 The right tool, measured
 
 | Model: `gemini-3.1-flash-live-preview` | Right tool |
 |---|---|
-| Mark LVII, as members have it | 80 / 89 (90 %) |
-| Mark LVIII, no plugins | 89 / 89 and 88 / 89 (two runs) |
-| Mark LVIII + 28 Academy plugins | core 88 / 89 · plugin requests 31 / 31 |
+| G.E.N.I.E, as members have it | 80 / 89 (90 %) |
+| G.E.N.I.E, no plugins | 89 / 89 and 88 / 89 (two runs) |
+| G.E.N.I.E + 28 Academy plugins | core 88 / 89 · plugin requests 31 / 31 |
 
 The remaining single misses were right in every other run. What was wrong, and
 what it does now:
@@ -75,7 +74,7 @@ what it does now:
 
 Window actions used to be keyboard chords sent to whichever window had focus —
 which, while you talk to it, was often the assistant itself: *"minimise"* minimised
-JARVIS. The new `window_control` tool:
+G.E.N.I.E. The new `window_control` tool:
 
 * **minimise, maximise, restore, snap left / right, focus, move to another
   monitor** (next, previous or a number), and **list** — on the **named** app's own
@@ -132,11 +131,10 @@ Core; a choice you already made is kept.
 > 🎓 **The plugins are not in this repository.** WhatsApp, Telegram, Gmail and
 > Calendar control, the screen agent, Face Lock, Gesture Control, Holo Desk, Planet
 > Watch and the rest are given to members of the
-> **[FatihMakes Academy](https://whop.com/fatihmakes/products/fatihmakes-academy/)**.
 > Drop their files into `plugins/` and they run as they are.
 
 A plugin is written once and given to Academy members; the same file now loads in
-JARVIS. Instead of rewriting the plugins, JARVIS offers the modules they use —
+G.E.N.I.E. Instead of rewriting the plugins, JARVIS offers the modules they use —
 paths, sentences by key (`locales/`), cameras, input lock, a secret store, the
 installed-apps list, the user's region and language, MET Norway weather and more.
 
@@ -170,8 +168,7 @@ you.
   as the pattern. The API key file, the dashboard's TLS private key, a linked
   WhatsApp session and Google OAuth tokens would all have been committed. Each
   comment has its own line now, and every rule was checked with `git check-ignore`.
-  **If you pushed your own copy of an earlier Mark, check that `config/api_keys.json`
-  is not in it.**
+
 
 ---
 
@@ -186,7 +183,7 @@ you.
 | 🛰️ Living HUD | Numbered panels wired to the centre, a dock of round buttons, one pop-up at a time fitted to the window |
 | 🌀 Arc Core | A new centrepiece — bearing scale, turning rings, CPU and memory arcs, radar sweep, a voice line that follows the real audio |
 | 🎨 Appearance Panel | Centre, colour, background, motion, glow, glass, parallax, scanlines and which panels show — applied live |
-| 🧩 Academy Plugins, Unchanged | The plugin file that runs in Torvis loads here as it is — plugins come with the [FatihMakes Academy](https://whop.com/fatihmakes/products/fatihmakes-academy/) |
+| 🧩 Academy Plugins, Unchanged | The plugin file that runs in Torvis loads here as it is — plugins come with the 
 | 🔒 Face Lock & PIN | A plugin can lock the computer until it has seen you; your own PIN, kept only as a hash, unlocks it another way |
 | 🌦️ Real Weather | Numbers from MET Norway for any place, instead of a search page |
 | 🧵 Background Tasks | Long work runs beside the conversation — checkpointed every step, resumed after a restart, stopped, finished early or re-steered by voice |
@@ -262,7 +259,7 @@ you.
 
 ---
 
-## 📦 Previously, in Mark LVII
+## 📦 Previously, in G.E.N.I.E
 
 No new dependency. Everything below is built from what the app already had: the
 Gemini ladder, the DuckDuckGo search the web tool already used, and PyQt.
@@ -397,7 +394,7 @@ reach them.
 
 ---
 
-## 📦 Previously, in Mark LVI
+## 📦 Previously, in G.E.N.I.E
 
 **Nothing new is installed by default.** Talking to a model — local or hosted — uses `httpx`, which already ships with `google-genai`. The system's own voices need no Python package at all. Local speech recognition (`faster-whisper`) and the neural voice (`piper-tts`) are one-click installs from inside the panel, and are deliberately absent from `requirements.txt`: a fresh clone that only ever uses Gemini should not download several hundred megabytes for a feature it will not open.
 
@@ -553,7 +550,7 @@ The evidence is real work, not a longer sentence. Opening an application watches
 
 > The shape came from `whatsapp_call.py` and `whatsapp_guard.py`, which reached it by hand after a real message was reported as sent when nothing had gone. The comment there is the whole argument: *"A tool that reports only its successes is an invitation to invent the rest."*
 
-### 🚪 "Close the app" closed JARVIS
+### 🚪 "Close the app" closed G.E.N.I.E
 
 The old close was two lines with no target:
 
@@ -612,18 +609,13 @@ There is also an **output volume slider**, and it belongs to the device chosen t
 
 ### 📱 The phone dashboard
 
-**It is plain HTTP on your local network, and that is a decision rather than an
-oversight.** This release tried making TLS mandatory and it was a mistake worth
-writing down: the certificate has to be self-signed, because no certificate
-authority will vouch for `192.168.1.108`, and a phone treats a self-signed
-certificate as an attack. Chrome shows a full-page interstitial. A QR scanner
-that opens links in its own in-app browser often shows a blank page and offers
-no way through at all, because those views have no "Advanced" button by design.
+**HTTPS is the default.** JARVIS creates a machine-local certificate and uses
+TLS whenever setup succeeds; the certificate may need to be trusted on each phone.
+If TLS setup is unavailable, the dashboard falls back to plain HTTP with a clear
+warning. Traffic and commands are then not encrypted, so use that fallback only
+on a trusted local network.
 
-A dashboard nobody can reach is not a more secure product than one they can. So
-HTTPS is opt-in — `"dashboard_https": true` in `config/api_keys.json`, and the
-certificate is generated for you — and everything else that actually guards the
-door stayed:
+The pairing key, token expiry, and login rate limit still guard access:
 
 * The pairing key is **eight characters through PBKDF2 at 200,000 rounds**,
   not six through a single round of SHA-256. That was an offline search
@@ -636,11 +628,13 @@ door stayed:
 * **"Revoke all devices" now ends the live sessions** it always claimed to. It
   cleared the remembered devices and left every session those devices had
   already opened working, which is the one case anybody presses it for.
-* When HTTPS *is* switched on, commands are **AES-256-GCM**, not AES-CBC. CBC
-  concealed a message and did nothing to stop one being changed; an attacker on
-  the same network could flip bits and the assistant would act on whatever fell
-  out. Over plain HTTP there is no `crypto.subtle` and so no encryption at all —
-  the page says `NO ENC` on its own badge rather than pretending otherwise.
+* Commands use **AES-256-GCM** in a secure browser context. Over the plain-HTTP
+  fallback there is no `crypto.subtle` and so no command encryption; the page
+  says `NO ENC` on its badge rather than pretending otherwise.
+* Bearer tokens are sent in WebSocket authentication frames and download
+  Authorization headers, never in URLs.
+* Uploads are limited to **500 MiB per file**, **two concurrent transfers**,
+  **10 attempts per paired device per hour**, and **1 GiB of stored uploads**.
 
 **And Windows was blocking it, per executable, invisibly.** This produced the
 strangest report of the release: the dashboard worked when JARVIS was started
@@ -719,11 +713,6 @@ Nothing is removed to get there. And `tier` — the per-file override that decid
 
 ---
 
-## 📦 Previously, in Mark LV
-
-One new dependency for the whole release — `yt-dlp`, and only to turn a YouTube page into something Qt can play.
-
-### The display
 
 #### 📺 Video where the face is
 The HUD already had a surface that takes the centre of the screen and gives it back: the camera. Video shares that same stack, so the avatar, the live camera and a video can never be on screen at once — and a video always lands exactly where you are already looking.
@@ -777,9 +766,9 @@ That middle row is where the time was going. Only quota and 404 used to be coole
 ### The shape
 
 #### 🧩 Everything bundled drives the computer
-The bundled skill list had grown to seventeen, and some of it was nobody's business but its author's. **Not everyone updates games; everyone opens applications.**
+The bundled skill list had grown to seventeen, and some of it was nobody's business but its author's. **Not everyone updates games; 
 
-Mark LV trims it to **twelve**, and every one of them does the same kind of thing: drive this machine. Applications, the browser, files, the desktop, the screen, the clock, the weather, the display. The rule is written into the project tree, so the next skill lands in the right folder without anyone having to ask.
+**twelve**, and every one of them does the same kind of thing: drive this machine. Applications, the browser, files, the desktop, the screen, the clock, the weather, the display. The rule is written into the project tree, so the next skill lands in the right folder without anyone having to ask.
 
 This is not only tidiness. Every bundled skill is declared to the model on **every** connection, whether you ever use it or not. The declarations sent at startup dropped from **16,827 characters to 12,907** — roughly a thousand tokens off every session, and five fewer wrong tools for the model to reach for.
 
@@ -800,12 +789,6 @@ This is not only tidiness. Every bundled skill is declared to the model on **eve
 > Built on the Mark LI–LV foundation: the **🧑‍🎤 Holographic Avatar**, **👄 Lip-Sync**, **🎚️ Push-to-Talk**, **🔇 Self-Echo Guard**, **🧩 Plugin System**, **♾️ Unlimited Sessions**, **🎨 Live Theming** and **🎙️ Wake Word** are all still here.
 
 ---
-
-## 🔄 The Foundation Update — in every Mark from LII
-
-These four landed across **Mark LII, LIII, LIV and LV at the same time**, after each of those releases had already shipped. They are not what any one of those versions originally introduced; they are the floor all of them now stand on, so moving up a Mark never costs you something the one below it had.
-
-No new dependencies. No bundled asset files. No hardcoded language, and nothing that assumes one operating system.
 
 ### 🧠 A memory that actually remembers
 
@@ -894,34 +877,11 @@ It is held in memory only, deliberately: writing it to disk would make a fresh l
 * An unresolvable saved audio device, or one the driver refuses to open, falls back to the system default and says so — on both the microphone and the speakers.
 * A rejected session-resumption handle is dropped after one attempt, so an expired handle can never be replayed on every retry and prevent the reconnect it exists to protect.
 
-
-
----
-
-## 🗺️ Mark Roadmap
-
-| Mark | Focus |
-|---|---|
-| **XLIX** | Auto-start · clipboard intelligence · assistant customization |
-| **L** | Session memory · background monitoring · proactive 2.0 · instant vision |
-| **LI** | Plugin system · affective dialog · proactive audio · unlimited sessions |
-| **LII** | Voice picker · live theming · reactive HUD · recallable memory · undo · real confirmation · audio device picker · session continuity |
-| **LIII** | Wake word · Gemini 3.1 Flash Live · instant acknowledgment · self-describing action/plugin architecture |
-| **LIV** | Holographic avatar · viseme lip-sync · facial acting · face-as-status · push-to-talk · self-echo guard · runtime self-knowledge & limits |
-| **LV** | Video on the HUD · model ladder with measured fallback · split settings drawers · trimmed bundled skill list |
-| **LVI** | Choose your engine · local & third-party models · Whisper + Piper in ~50 languages · language-following voice · ElevenLabs · tool budget for small models · verified outcomes instead of claimed ones · close an app by name · untrusted-content boundary · platform honesty on Wayland and macOS · hardened phone dashboard |
-| *shared* | The last five above also shipped to LIII, LIV and LV at the same time — moving up a Mark never loses them |
-| **LVII** | Background tasks · agents as files · deep research with quotes checked in code · one routine engine for briefing, check-ins, news watch and reminders · quiet hours · command-center HUD · 3-D reactor core · re-measured model ladder |
-| **LVIII** | The right tool, measured (90 % → 99–100 %) · windows by the app's name · apps by their real names · living HUD with the Arc Core · Appearance panel · Academy plugins run unchanged · Face Lock with a PIN · real weather numbers |
-| **LIX+** | MCP tools · an approval policy for actions · event-driven proactivity · a knowledge folder · conversation history · interrupt by voice |
-
----
-
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/FatihMakes/Mark-LVIII.git
-cd Mark-LVIII
+git clone https://github.com/kittycreator404/G.E.N.I.E..git G.E.N.I.E
+cd G.E.N.I.E
 python setup.py        # installs deps for YOUR OS + the browser automation engine
 python main.py
 ```
@@ -957,7 +917,7 @@ python main.py
 ## 🗂️ Project Structure
 
 ```
-Mark LVIII/
+G.E.N.I.E/
 ├── main.py                   # Core loop — Gemini Live session, audio I/O, viseme extraction, tool dispatch
 ├── ui.py                     # JarvisUI — what main.py builds and plugins receive as `player`;
 │                             #   re-exports every name the old single-file ui.py defined
@@ -1088,20 +1048,6 @@ Mark LVIII/
     ├── api_keys.json         # API key, name, voice, colour, toggles — created on first launch (git-ignored)
     └── certs/                # Self-signed TLS pair for the phone dashboard — generated locally (git-ignored)
 ```
-
----
-
-## 🙏 Third-Party Assets
-
-| Asset | Source | Licence |
-| --- | --- | --- |
-| `core/face_model.obj` | [MediaPipe](https://github.com/google-ai-edge/mediapipe) canonical face model — 468 vertices of measured human face geometry | Apache License 2.0 |
-| `models/face/face_detection_yunet_2023mar.onnx` | [OpenCV Model Zoo](https://github.com/opencv/opencv_zoo) — YuNet face detection | MIT |
-| `models/face/face_recognition_sface_2021dec_int8.onnx` | [OpenCV Model Zoo](https://github.com/opencv/opencv_zoo) — SFace face recognition | Apache License 2.0 |
-| `models/hands/*.onnx` | [OpenCV Model Zoo](https://github.com/opencv/opencv_zoo) — MediaPipe palm detection and hand pose | Apache License 2.0 |
-
----
-
 ## 🔒 Your Data
 
 Everything stays on your machine. There is no MARK server, no telemetry and no account.
@@ -1121,23 +1067,6 @@ All of them are listed in `.gitignore`, so a fork or a pull request cannot leak 
 
 Your voice is streamed to Google's Gemini Live API while a session is open; that is the one thing that leaves your computer, and it stops when you mute or close the app.
 
-**Mark LVI changes what that sentence can say about you.** Choose a local engine — Whisper on your CPU, a model served by Ollama or LM Studio, your system's own voice — and nothing leaves the machine at all: no audio, no transcript, no key, no account. Choose a hosted provider instead and your audio and text go to that vendor rather than to Google. The panel says which is which, and the assistant never quietly switches between them.
-
----
-
 ## ⚠️ License
 
-Personal and non-commercial use only.
-Licensed under **[Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)**.
-
 ---
-
-## 👤 Connect with the Creator
-
-Engineered by a developer building a real-world JARVIS-style assistant.
-⭐ **Star the repository to support the journey to Mark 100.**
-
-| Platform | Link |
-| --- | --- |
-| YouTube | [@FatihMakes](https://www.youtube.com/@FatihMakes) |
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
